@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Truva Studio - AI Creative Automation</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css?v=1.1">
+</head>
+<body class="dark-theme">
+  <!-- App Container -->
+  <div class="app-container">
+    
+    <!-- Sidebar Panel (Controls) -->
+    <aside class="sidebar">
+      <!-- App Header -->
+      <div class="sidebar-header">
+        <div class="logo-area">
+          <img src="logo.png?v=1.3" alt="TRUVA | TRUPARTNERS" style="height: 22px; display: block;">
+        </div>
+      </div>
+
+      <!-- Scrollable Controls -->
+      <div class="sidebar-content">
+        
+        <!-- SECTION: CONTENT & TEXTS -->
+        <div class="accordion-item active" id="sec-text">
+          <div class="accordion-header">
+            <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/>
+            </svg>
+            <h2>Flyer Text Details</h2>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="form-group row">
+              <div class="col">
+                <label for="input-logo-left">Logo Left</label>
+                <input type="text" id="input-logo-left" value="TRUV">
+              </div>
+              <div class="col">
+                <label for="input-logo-right">Logo Right</label>
+                <input type="text" id="input-logo-right" value="TRUPARTNERS">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="input-header">Header Tagline</label>
+              <input type="text" id="input-header" value="OPEN HOUSE AT">
+            </div>
+
+            <div class="form-group">
+              <label for="input-title">Main Property Name</label>
+              <textarea id="input-title" rows="2">Rustomjee Seasons</textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="input-banner">Event Details Bar</label>
+              <input type="text" id="input-banner" value="19th - 20th May  |  11 am - 7 pm  |  Unit No. 1001 B">
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: PROPERTY HIGHLIGHTS -->
+        <div class="accordion-item active" id="sec-features">
+          <div class="accordion-header">
+            <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <line x1="9" y1="3" x2="9" y2="21"/>
+              <line x1="3" y1="9" x2="21" y2="9"/>
+            </svg>
+            <h2>Property Highlights</h2>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="feature-inputs" id="feature-inputs-container">
+              <!-- Feature 1 -->
+              <div class="feature-item-form" data-index="0">
+                <div class="feature-form-row">
+                  <div class="icon-selector-wrapper">
+                    <button class="icon-select-btn" title="Choose Icon">
+                      <!-- Current Icon SVG will be rendered here -->
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    </button>
+                    <div class="icon-dropdown">
+                      <div class="icon-option" data-icon="house" title="House"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+                      <div class="icon-option" data-icon="balcony" title="Balcony"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="12" rx="2"/><path d="M3 15h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4z"/></svg></div>
+                      <div class="icon-option" data-icon="area" title="Area (sq ft)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg></div>
+                      <div class="icon-option" data-icon="parking" title="Parking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+                      <div class="icon-option" data-icon="bed" title="Bed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16M2 11h20M22 4v16M6 4h12"/></svg></div>
+                      <div class="icon-option" data-icon="bath" title="Bath"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6v3m3-3v3m3-3v3M2 17h20M4 17a6 6 0 0 1 12 0"/></svg></div>
+                      <div class="icon-option" data-icon="tree" title="Garden/Tree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12M12 12c3.5 0 6-2.5 6-6s-2.5-4-6-4-6 .5-6 4 2.5 6 6 6z"/></svg></div>
+                      <div class="icon-option" data-icon="star" title="Star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    </div>
+                  </div>
+                  <input type="text" class="feature-text-input" value="Fully Renovated 3.5 BHK">
+                </div>
+              </div>
+              
+              <!-- Feature 2 -->
+              <div class="feature-item-form" data-index="1">
+                <div class="feature-form-row">
+                  <div class="icon-selector-wrapper">
+                    <button class="icon-select-btn" title="Choose Icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="12" rx="2"/><path d="M3 15h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4z"/></svg>
+                    </button>
+                    <div class="icon-dropdown">
+                      <!-- Dropdown options populated dynamically or hardcoded structure -->
+                      <div class="icon-option" data-icon="house" title="House"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+                      <div class="icon-option" data-icon="balcony" title="Balcony"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="12" rx="2"/><path d="M3 15h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4z"/></svg></div>
+                      <div class="icon-option" data-icon="area" title="Area (sq ft)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg></div>
+                      <div class="icon-option" data-icon="parking" title="Parking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+                      <div class="icon-option" data-icon="bed" title="Bed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16M2 11h20M22 4v16M6 4h12"/></svg></div>
+                      <div class="icon-option" data-icon="bath" title="Bath"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6v3m3-3v3m3-3v3M2 17h20M4 17a6 6 0 0 1 12 0"/></svg></div>
+                      <div class="icon-option" data-icon="tree" title="Garden/Tree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12M12 12c3.5 0 6-2.5 6-6s-2.5-4-6-4-6 .5-6 4 2.5 6 6 6z"/></svg></div>
+                      <div class="icon-option" data-icon="star" title="Star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    </div>
+                  </div>
+                  <input type="text" class="feature-text-input" value="1 Balcony">
+                </div>
+              </div>
+
+              <!-- Feature 3 -->
+              <div class="feature-item-form" data-index="2">
+                <div class="feature-form-row">
+                  <div class="icon-selector-wrapper">
+                    <button class="icon-select-btn" title="Choose Icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg>
+                    </button>
+                    <div class="icon-dropdown">
+                      <div class="icon-option" data-icon="house" title="House"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+                      <div class="icon-option" data-icon="balcony" title="Balcony"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="12" rx="2"/><path d="M3 15h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4z"/></svg></div>
+                      <div class="icon-option" data-icon="area" title="Area (sq ft)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg></div>
+                      <div class="icon-option" data-icon="parking" title="Parking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+                      <div class="icon-option" data-icon="bed" title="Bed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16M2 11h20M22 4v16M6 4h12"/></svg></div>
+                      <div class="icon-option" data-icon="bath" title="Bath"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6v3m3-3v3m3-3v3M2 17h20M4 17a6 6 0 0 1 12 0"/></svg></div>
+                      <div class="icon-option" data-icon="tree" title="Garden/Tree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12M12 12c3.5 0 6-2.5 6-6s-2.5-4-6-4-6 .5-6 4 2.5 6 6 6z"/></svg></div>
+                      <div class="icon-option" data-icon="star" title="Star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    </div>
+                  </div>
+                  <input type="text" class="feature-text-input" value="1463 sq ft">
+                </div>
+              </div>
+
+              <!-- Feature 4 -->
+              <div class="feature-item-form" data-index="3">
+                <div class="feature-form-row">
+                  <div class="icon-selector-wrapper">
+                    <button class="icon-select-btn" title="Choose Icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    </button>
+                    <div class="icon-dropdown">
+                      <div class="icon-option" data-icon="house" title="House"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+                      <div class="icon-option" data-icon="balcony" title="Balcony"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="12" rx="2"/><path d="M3 15h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4z"/></svg></div>
+                      <div class="icon-option" data-icon="area" title="Area (sq ft)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg></div>
+                      <div class="icon-option" data-icon="parking" title="Parking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+                      <div class="icon-option" data-icon="bed" title="Bed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4v16M2 11h20M22 4v16M6 4h12"/></svg></div>
+                      <div class="icon-option" data-icon="bath" title="Bath"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6v3m3-3v3m3-3v3M2 17h20M4 17a6 6 0 0 1 12 0"/></svg></div>
+                      <div class="icon-option" data-icon="tree" title="Garden/Tree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22V12M12 12c3.5 0 6-2.5 6-6s-2.5-4-6-4-6 .5-6 4 2.5 6 6 6z"/></svg></div>
+                      <div class="icon-option" data-icon="star" title="Star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                    </div>
+                  </div>
+                  <input type="text" class="feature-text-input" value="2 Covered Parking">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: PROPERTY PHOTO & BG REMOVAL -->
+        <div class="accordion-item active" id="sec-photo">
+          <div class="accordion-header">
+            <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+            <h2>Property Image & Background</h2>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="accordion-body">
+            
+            <!-- Uploader Drop Zone -->
+            <div class="upload-dropzone" id="dropzone">
+              <input type="file" id="file-input" accept="image/*" style="display: none;">
+              <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+              </svg>
+              <span>DRAG & DROP PHOTO HERE</span>
+              <p>OR CLICK TO BROWSE FROM DEVICE</p>
+            </div>
+
+            <!-- Image Settings (Only active when image is loaded) -->
+            <div id="image-controls" class="disabled-controls">
+              <!-- Engine Selector -->
+              <div class="form-group">
+                <label for="select-removal-mode">Background Removal Mode</label>
+                <div class="select-wrapper">
+                  <select id="select-removal-mode" disabled>
+                    <option value="none">Original Image (No Removal)</option>
+                    <option value="ai">AI Background Removal (Cloud/Local)</option>
+                    <option value="chromakey">Chroma Key / Color Eraser (Instant)</option>
+                    <option value="brush">Manual Paint Brush Mask</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- AI Status / Progress -->
+              <div id="ai-loading-overlay" class="hidden">
+                <div class="spinner"></div>
+                <span id="ai-status-text">Readying AI Model...</span>
+              </div>
+
+              <!-- Chroma Key Specific controls -->
+              <div id="chromakey-controls" class="sub-panel hidden">
+                <div class="form-group row v-align">
+                  <label for="color-picker-key">Color to Erase</label>
+                  <div class="color-picker-container">
+                    <input type="color" id="color-picker-key" value="#ffffff">
+                    <button class="eyedropper-btn" id="eyedropper-trigger" title="Select color from image">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M2 22l6-6M8 16l10-10 4 4-10 10-4-4z"/>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <div class="label-with-value">
+                    <label for="slider-chroma-tolerance">Tolerance</label>
+                    <span id="val-chroma-tolerance">30</span>
+                  </div>
+                  <input type="range" id="slider-chroma-tolerance" min="1" max="150" value="30">
+                </div>
+                <div class="form-group">
+                  <div class="label-with-value">
+                    <label for="slider-chroma-feather">Feather / Smoothness</label>
+                    <span id="val-chroma-feather">10</span>
+                  </div>
+                  <input type="range" id="slider-chroma-feather" min="0" max="50" value="10">
+                </div>
+              </div>
+
+              <!-- Manual Brush Specific controls -->
+              <div id="brush-controls" class="sub-panel hidden">
+                <div class="brush-modes">
+                  <button class="brush-btn active" id="brush-mode-erase">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 20H4M20 12l-8 8-4-4 8-8 4 4z"/></svg>
+                    Erase
+                  </button>
+                  <button class="brush-btn" id="brush-mode-restore">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                    Restore
+                  </button>
+                </div>
+                <div class="form-group">
+                  <div class="label-with-value">
+                    <label for="slider-brush-size">Brush Size</label>
+                    <span id="val-brush-size">25 px</span>
+                  </div>
+                  <input type="range" id="slider-brush-size" min="2" max="100" value="25">
+                </div>
+                <button class="action-btn-danger outline" id="btn-clear-brush">Reset Brush Strokes</button>
+              </div>
+
+              <!-- Position and scale sliders -->
+              <div class="sliders-section">
+                <h3>Position & Scaling</h3>
+                
+                <div class="form-group">
+                  <div class="label-with-value">
+                    <label for="slider-img-scale">Scale</label>
+                    <span id="val-img-scale">1.0x</span>
+                  </div>
+                  <input type="range" id="slider-img-scale" min="0.1" max="3" step="0.01" value="1.0">
+                </div>
+
+                <div class="form-group row">
+                  <div class="col">
+                    <div class="label-with-value">
+                      <label for="slider-img-x">Offset X</label>
+                      <span id="val-img-x">0px</span>
+                    </div>
+                    <input type="range" id="slider-img-x" min="-400" max="400" value="0">
+                  </div>
+                  <div class="col">
+                    <div class="label-with-value">
+                      <label for="slider-img-y">Offset Y</label>
+                      <span id="val-img-y">0px</span>
+                    </div>
+                    <input type="range" id="slider-img-y" min="-400" max="400" value="0">
+                  </div>
+                </div>
+
+                <div class="form-group row">
+                  <div class="col">
+                    <div class="label-with-value">
+                      <label for="slider-img-rotate">Rotate</label>
+                      <span id="val-img-rotate">0°</span>
+                    </div>
+                    <input type="range" id="slider-img-rotate" min="-180" max="180" value="0">
+                  </div>
+                  <div class="col">
+                    <div class="label-with-value">
+                      <label for="slider-img-fade">Bottom Fade</label>
+                      <span id="val-img-fade">30%</span>
+                    </div>
+                    <input type="range" id="slider-img-fade" min="0" max="100" value="30">
+                  </div>
+                </div>
+                
+                <div class="form-group row">
+                  <div class="col">
+                    <div class="label-with-value">
+                      <label for="slider-img-brightness">Brightness</label>
+                      <span id="val-img-brightness">100%</span>
+                    </div>
+                    <input type="range" id="slider-img-brightness" min="50" max="150" value="100">
+                  </div>
+                  <div class="col">
+                    <div class="label-with-value">
+                      <label for="slider-img-contrast">Contrast</label>
+                      <span id="val-img-contrast">100%</span>
+                    </div>
+                    <input type="range" id="slider-img-contrast" min="50" max="150" value="100">
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SECTION: FOOTER & ADDRESS -->
+        <div class="accordion-item" id="sec-footer">
+          <div class="accordion-header">
+            <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <h2>Footer & Contact Info</h2>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="accordion-body">
+            <div class="form-group">
+              <label for="input-footer-banner">Footer Subtitle Banner</label>
+              <input type="text" id="input-footer-banner" value="Take your time to explore. Treats on us!">
+            </div>
+
+            <div class="form-group">
+              <label for="input-footer-web">Website</label>
+              <input type="text" id="input-footer-web" value="www.truva.in">
+            </div>
+
+            <div class="form-group">
+              <label for="input-footer-phone">Phone Number</label>
+              <input type="text" id="input-footer-phone" value="+91 86554 10717">
+            </div>
+
+            <div class="form-group">
+              <label for="input-footer-loc">Location Tag</label>
+              <input type="text" id="input-footer-loc" value="Rustomjee Seasons">
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: STYLE & THEME -->
+        <div class="accordion-item" id="sec-style">
+          <div class="accordion-header">
+            <svg class="header-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+              <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/>
+            </svg>
+            <h2>Visual Theme & Accent</h2>
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="accordion-body">
+            <!-- Theme presets -->
+            <div class="form-group">
+              <label>Theme Style Presets</label>
+              <div class="theme-presets">
+                <button class="theme-btn active" data-theme="truva-orange" style="background: linear-gradient(135deg, #ff5e36, #f12711);">
+                  <span>Truva Orange</span>
+                </button>
+                <button class="theme-btn" data-theme="midnight-lux" style="background: linear-gradient(135deg, #1e293b, #0f172a);">
+                  <span>Midnight Black</span>
+                </button>
+                <button class="theme-btn" data-theme="emerald-gold" style="background: linear-gradient(135deg, #0f766e, #042f2e);">
+                  <span>Emerald Luxury</span>
+                </button>
+                <button class="theme-btn" data-theme="sunset-pink" style="background: linear-gradient(135deg, #ec4899, #831843);">
+                  <span>Sunset Pink</span>
+                </button>
+                <button class="theme-btn" data-theme="ocean-blue" style="background: linear-gradient(135deg, #2563eb, #1e3a8a);">
+                  <span>Deep Ocean</span>
+                </button>
+                <button class="theme-btn" data-theme="custom" style="background: linear-gradient(135deg, #555, #222);">
+                  <span>Custom Gradient</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Custom Gradient Picker -->
+            <div id="custom-theme-colors" class="form-group row hidden">
+              <div class="col">
+                <label for="color-custom-start">Start Color</label>
+                <input type="color" id="color-custom-start" value="#ff5e36">
+              </div>
+              <div class="col">
+                <label for="color-custom-end">End Color</label>
+                <input type="color" id="color-custom-end" value="#f12711">
+              </div>
+            </div>
+
+            <!-- Silhouette opacity -->
+            <div class="form-group">
+              <div class="label-with-value">
+                <label for="slider-silhouette-opacity">Background Buildings Silhouette Opacity</label>
+                <span id="val-silhouette-opacity">10%</span>
+              </div>
+              <input type="range" id="slider-silhouette-opacity" min="0" max="40" value="10">
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Action Panel -->
+      <div class="sidebar-actions">
+        <button class="action-btn primary" id="btn-download-png">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+          Download Story (PNG)
+        </button>
+        <button class="action-btn outline" id="btn-reset">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
+          </svg>
+          Reset All
+        </button>
+      </div>
+
+    </aside>
+
+    <!-- Main Workspace (Preview) -->
+    <main class="workspace">
+      
+      <!-- Top Bar -->
+      <header class="workspace-header">
+        <div class="workspace-title">
+          <h2>Creative Preview</h2>
+          <span class="badge">Real-Time Composite</span>
+        </div>
+        <div class="workspace-meta">
+          <span>Resolution: <strong id="preview-res">1080 x 1620 px</strong> (Figma Base Scale)</span>
+        </div>
+      </header>
+
+      <!-- Preview Viewport -->
+      <div class="viewport">
+        <!-- Live Editor Card Container -->
+        <div class="creative-card-container" id="creative-card-container">
+          
+          <!-- Canvas Element -->
+          <canvas id="creative-canvas" width="540" height="810"></canvas>
+
+          <!-- Interactive Contenteditable HTML Overlay -->
+          <!-- We absolute-position this overlay layer exactly on top of the canvas, scaling with it. -->
+          <div class="interactive-overlay" id="overlay-layer">
+            
+            <!-- Top Logo Row -->
+            <div class="overlay-node" style="top: 6.8%; left: 8.5%; height: 26px;">
+              <img id="node-logo-img" src="logo.png?v=1.3" style="height: 100%; display: block;" alt="TRUVA | TRUPARTNERS">
+            </div>
+
+            <!-- Header Tagline -->
+            <div class="overlay-node" style="top: 14.5%; left: 8.5%; right: 8.5%; text-align: left;">
+              <span class="editable-node tagline-node" contenteditable="true" id="node-header" title="Click to edit tagline">OPEN HOUSE AT</span>
+            </div>
+
+            <!-- Main Property Title -->
+            <div class="overlay-node" style="top: 18.2%; left: 8.5%; right: 8.5%; text-align: left;">
+              <div class="editable-node title-node" contenteditable="true" id="node-title" title="Click to edit title">Rustomjee Seasons</div>
+            </div>
+
+            <!-- White Details Banner -->
+            <div class="overlay-node banner-node-wrapper" style="top: 36.5%; left: 8.5%; right: 8.5%;">
+              <div class="editable-node banner-node" contenteditable="true" id="node-banner" title="Click to edit banner details">19th - 20th May  |  11 am - 7 pm  |  Unit No. 1001 B</div>
+            </div>
+
+            <!-- Feature Bullet List -->
+            <div class="overlay-node features-list-wrapper" style="top: 48.5%; left: 8.5%; width: 45%;">
+              <div class="overlay-feature-item" data-index="0">
+                <span class="feature-icon-span" id="node-feat-icon-0">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                </span>
+                <span class="editable-node feature-text-span" contenteditable="true" id="node-feat-text-0">Fully Renovated 3.5 BHK</span>
+              </div>
+              <div class="overlay-feature-item" data-index="1">
+                <span class="feature-icon-span" id="node-feat-icon-1">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="12" rx="2"/><path d="M3 15h18v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4z"/></svg>
+                </span>
+                <span class="editable-node feature-text-span" contenteditable="true" id="node-feat-text-1">1 Balcony</span>
+              </div>
+              <div class="overlay-feature-item" data-index="2">
+                <span class="feature-icon-span" id="node-feat-icon-2">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg>
+                </span>
+                <span class="editable-node feature-text-span" contenteditable="true" id="node-feat-text-2">1463 sq ft</span>
+              </div>
+              <div class="overlay-feature-item" data-index="3">
+                <span class="feature-icon-span" id="node-feat-icon-3">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                </span>
+                <span class="editable-node feature-text-span" contenteditable="true" id="node-feat-text-3">2 Covered Parking</span>
+              </div>
+            </div>
+
+            <!-- Footer Subtitle Banner -->
+            <div class="overlay-node footer-banner-wrapper" style="bottom: 5.0%; left: 0; right: 0; height: 4.5%;">
+              <span class="editable-node footer-banner-node" contenteditable="true" id="node-footer-banner">Take your time to explore. <strong style="font-weight: 700;">Treats on us!</strong></span>
+            </div>
+
+            <!-- Footer Icons Row -->
+            <div class="overlay-node footer-contacts-wrapper" style="bottom: 0; left: 0; right: 0; height: 5.0%;">
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="footer-icon-svg"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span class="editable-node contact-node" contenteditable="true" id="node-footer-web">www.truva.in</span>
+              </div>
+              <span class="footer-contact-divider">|</span>
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="footer-icon-svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span class="editable-node contact-node" contenteditable="true" id="node-footer-phone">+91 86554 10717</span>
+              </div>
+              <span class="footer-contact-divider">|</span>
+              <div class="footer-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="footer-icon-svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="editable-node contact-node" contenteditable="true" id="node-footer-loc">Rustomjee Seasons</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Eyedropper indicator ring -->
+          <div id="eyedropper-indicator" class="hidden"></div>
+          
+          <!-- Brush cursor ring on hover (Manual Brush mode) -->
+          <div id="brush-cursor" class="hidden"></div>
+
+        </div>
+      </div>
+
+      <!-- Feature highlight footer -->
+      <footer class="workspace-footer">
+        <div class="badge-feature">
+          <span class="dot green-dot"></span>
+          <span>LOCAL + CLOUD AI REMOVAL</span>
+        </div>
+        <div class="badge-feature">
+          <span class="dot orange-dot"></span>
+          <span>REAL-TIME COMPOSITING</span>
+        </div>
+        <div class="badge-feature">
+          <span class="dot purple-dot"></span>
+          <span>HIGH-RES EXPORTS (1080P/4K)</span>
+        </div>
+      </footer>
+
+    </main>
+
+  </div>
+  
+  <!-- JavaScript -->
+  <script src="app.js?v=1.1" type="module"></script>
+</body>
+</html>
